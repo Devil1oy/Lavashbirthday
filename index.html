@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка персонажа: Имя Друга</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="character-card">
+
+            <!-- Шапка с аватаркой и титулом -->
+            <div class="card-header">
+                <div class="avatar-container">
+                    <!-- ЗДЕСЬ БУДЕТ ТВОЕ ФОТО -->
+                    <img src="avatar.jpg" alt="Аватар" class="avatar" id="friendAvatar">
+                </div>
+                <div class="title-container">
+                    <h1 class="friend-name" id="friendName">Алексей</h1>
+                    <div class="friend-title">✧ Легендарный друг ✧</div>
+                    <div class="level-badge">Уровень 80</div>
+                </div>
+            </div>
+
+            <!-- Характеристики (Прогресс-бары) -->
+            <div class="stats-section">
+                <h2>Характеристики</h2>
+
+                <div class="stat-item">
+                    <div class="stat-label">
+                        <span>Чувство юмора</span>
+                        <span class="stat-value" id="humorValue">100%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" id="humorBar" style="width: 0%;">100%</div>
+                    </div>
+                </div>
+
+                <div class="stat-item">
+                    <div class="stat-label">
+                        <span>Надежность</span>
+                        <span class="stat-value" id="reliabilityValue">100%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" id="reliabilityBar" style="width: 0%;">100%</div>
+                    </div>
+                </div>
+
+                <div class="stat-item">
+                    <div class="stat-label">
+                        <span>Крутизна</span>
+                        <span class="stat-value" id="coolnessValue">100%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" id="coolnessBar" style="width: 0%;">100%</div>
+                    </div>
+                </div>
+
+                <div class="stat-item">
+                    <div class="stat-label">
+                        <span>Умение держать пиво</span>
+                        <span class="stat-value" id="beerValue">100%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" id="beerBar" style="width: 0%;">100%</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Достижения (Ачивки) -->
+            <div class="achievements-section">
+                <h2>Последние достижения</h2>
+                <div class="achievements-grid" id="achievementsGrid">
+                    <!-- Ачивки будут вставлены через JS -->
+                </div>
+            </div>
+
+            <!-- Кнопка подарка -->
+            <button class="gift-button" id="giftButton">🎁 Забрать награду</button>
+
+            <!-- Модальное окно с поздравлением (скрыто по умолчанию) -->
+            <div class="modal" id="congratsModal">
+                <div class="modal-content">
+                    <h2>🎉 С ДНЕМ РОЖДЕНИЯ! 🎉</h2>
+                    <p id="modalMessage"></p>
+                    <button class="close-modal" id="closeModal">Закрыть</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подключаем JS -->
+    <script src="script.js"></script>
+</body>
+</html>
