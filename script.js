@@ -1,12 +1,11 @@
 document.addEventListener('DOMContentLoaded', function() {
 
-    // --- НАСТРОЙКИ (только их и меняй) ---
-    const friendName = "Дима";               // Имя твоего друга
-    const friendAvatar = "avatar.jpg";        // Название файла с фото
-    const friendLevel = 22;                   // Его возраст (уровень)
+    const friendName = "Дима";
+    const friendAvatar = "avatar.jpg";
+    const friendLevel = 22;
     // -------------------------------------
 
-    // --- СПИСОК ДОСТИЖЕНИЙ (АЧИВОК) ---
+    // --- СПИСОК ДОСТИЖЕНИЙ ---
     const achievements = [
         // Открытые (unlocked: true)
         {
@@ -46,7 +45,7 @@ document.addEventListener('DOMContentLoaded', function() {
             unlocked: true
         },
 
-        // Закрытые (unlocked: false) - то, что ещё предстоит
+        // Закрытые (unlocked: false)
         {
             name: "Бессмертный",
             desc: "Не проснулся после бухича. Режим 'Зомби' активирован.",
@@ -67,11 +66,10 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     ];
 
-    // --- Устанавливаем имя и уровень друга ---
+    // --- Устанавливаем имя и уровень ---
     document.getElementById('friendName').textContent = friendName;
     document.getElementById('friendAvatar').src = friendAvatar;
 
-    // Обновляем уровень (находим бейдж и меняем текст)
     const levelBadge = document.querySelector('.level-badge');
     if (levelBadge) {
         levelBadge.textContent = `Уровень ${friendLevel}`;
@@ -125,7 +123,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const modal = document.getElementById('congratsModal');
         const modalMessage = document.getElementById('modalMessage');
 
-        // Новое сообщение: просто +Rep
+        // Сообщение: +Rep
         modalMessage.textContent = `${friendName}, ты получил: +Rep`;
 
         modal.classList.add('show');
@@ -182,4 +180,5 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     init();
+
 });
