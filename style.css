@@ -1,4 +1,4 @@
-/* Импортируем красивый шрифт */
+/* Импортируем шрифт */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
 
 * {
@@ -56,9 +56,9 @@ body {
     width: 100%;
     height: 100%;
     border-radius: 50%;
-    object-fit: cover; /* Это важно! Картинка заполнит контейнер без искажений */
+    object-fit: cover;
     border: 3px solid #1a1a2e;
-    background-color: #2a2a4e; /* Цвет на случай, если фото не загрузится */
+    background-color: #2a2a4e;
 }
 
 .title-container {
@@ -139,7 +139,7 @@ body {
     border-radius: 20px;
     position: relative;
     overflow: hidden;
-    transition: width 1.5s ease-in-out; /* Плавное заполнение */
+    transition: width 1.5s ease-in-out;
     display: flex;
     align-items: center;
     justify-content: flex-end;
@@ -235,7 +235,7 @@ body {
 
 /* Модальное окно */
 .modal {
-    display: none; /* Скрыто по умолчанию */
+    display: none; 
     position: fixed;
     top: 0;
     left: 0;
